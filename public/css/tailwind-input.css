@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@source "../../modules/**/*.php";
+@source "../../public/**/*.php";
+@source "../../index.php";
+@config "../../tailwind.config.js";

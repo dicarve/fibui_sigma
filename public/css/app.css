@@ -1,0 +1,271 @@
+/* 
+    SIGMA - Sistem Informasi Manajemen Kegiatan
+    Main Style Sheet
+    Standardised Modern Design System
+*/
+
+/* Offline Fonts: Plus Jakarta Sans */
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('../fonts/plus-jakarta-sans-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/plus-jakarta-sans-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../fonts/plus-jakarta-sans-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/plus-jakarta-sans-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/plus-jakarta-sans-700.woff2') format('woff2');
+}
+
+:root {
+    /* Brand: Orange Primary Palette */
+    --brand-50: #fff7ed;
+    --brand-100: #ffedd5;
+    --brand-200: #fed7aa;
+    --brand-300: #fdba74;
+    --brand-400: #fb923c;
+    --brand-500: #f97316;
+    --brand-600: #ea580c;
+    --brand-700: #c2410c;
+    --brand-800: #9a3412;
+    --brand-900: #7c2d12;
+    /* Slate Neutral Palette */
+    --slate-50: #f8fafc;
+    --slate-100: #f1f5f9;
+    --slate-200: #e2e8f0;
+    --slate-300: #cbd5e1;
+    --slate-400: #94a3b8;
+    --slate-500: #64748b;
+    --slate-600: #475569;
+    --slate-700: #334155;
+    --slate-800: #1e293b;
+    --slate-900: #0f172a;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--slate-800);
+    line-height: 1.6;
+    margin: 0;
+}
+
+body.public-bg {
+    /* Warm orange-tinted gradient background for public-facing pages */
+    background: radial-gradient(circle at top right, #ffedd5 0%, #f8fafc 40%);
+    background-attachment: fixed;
+}
+
+body.admin-bg {
+    background-color: var(--slate-50);
+}
+
+/* Glassmorphism System */
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 2rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+}
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Component: Inputs */
+.input-sleek {
+    transition: all 0.3s ease;
+    border-radius: 1rem !important;
+    padding: 0.875rem 1.125rem !important;
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    border: 1.5px solid var(--slate-200) !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.input-sleek:focus {
+    border-color: var(--brand-500) !important;
+    /* Orange-hued focus ring */
+    box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.12) !important;
+    background-color: #ffffff !important;
+    outline: none !important;
+}
+
+.label-modern {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--slate-600);
+    margin-bottom: 0.5rem;
+    display: block;
+    margin-left: 0.25rem;
+}
+
+/* Component: Buttons */
+.btn-modern {
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, var(--brand-500) 0%, var(--brand-600) 100%);
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 1.25rem;
+    font-weight: 700;
+    /* Orange-toned drop shadow */
+    box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn-modern:hover {
+    transform: translateY(-2px);
+    /* Deeper orange shadow on hover */
+    box-shadow: 0 20px 25px -5px rgba(249, 115, 22, 0.4);
+    background: linear-gradient(135deg, var(--brand-600) 0%, var(--brand-700) 100%);
+    color: white;
+}
+
+.btn-modern:active {
+    transform: scale(0.98);
+}
+
+/* Admin Dashboard Components */
+.card-admin {
+    background-color: #ffffff;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.card-admin:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    color: var(--slate-500);
+    font-weight: 600;
+    border-radius: 0.75rem;
+    transition: all 0.2s ease;
+    margin-bottom: 0.25rem;
+    text-decoration: none;
+}
+
+.sidebar-item:hover, .sidebar-item.active {
+    background-color: #ffffff;
+    color: var(--brand-600);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Admin Content Styling */
+.admin-content input, 
+.admin-content select, 
+.admin-content textarea {
+    border: 1px solid var(--slate-200);
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    outline: none;
+    transition: all 0.2s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.admin-content input:focus, 
+.admin-content select:focus, 
+.admin-content textarea:focus {
+    border-color: var(--brand-500);
+    /* Orange focus ring for admin form fields */
+    box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.12);
+}
+
+/* Custom Table Pagination Modern Overrides */
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+.pagination li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.pagination li a, .pagination li span {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    border: 2px solid var(--slate-100);
+    color: var(--slate-500);
+    font-weight: 700;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+.pagination li a:hover {
+    border-color: var(--brand-500);
+    color: var(--brand-600);
+}
+.pagination li.active span {
+    background-color: var(--brand-500);
+    border-color: var(--brand-500);
+    color: #ffffff;
+    /* Orange glow for active pagination item */
+    box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.25);
+    transform: scale(1.1);
+}
+.pagination li.disabled span {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* Generic Pagination Statements */
+.showing-statement {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--slate-400);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
